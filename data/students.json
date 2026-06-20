@@ -1,0 +1,32 @@
+[
+    {
+        "id":101,
+        "name":"Arjun",
+        "course":"BCA",
+        "semester":"6"
+    },
+    {
+        "id":102,
+        "name":"Meera",
+        "course":"BSc CS",
+        "semester":"4"
+    },
+    {
+        "id":103,
+        "name":"Rahul",
+        "course":"BCom",
+        "semester":"2"
+    },
+    {
+        "id":104,
+        "name":"Anjali",
+        "course":"BBA",
+        "semester":"6"
+    },
+    {
+        "id":105,
+        "name":"Akhil",
+        "course":"BCA",
+        "semester":"3"
+    }
+]
